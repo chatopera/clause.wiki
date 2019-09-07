@@ -1,6 +1,6 @@
 <a href="https://github.com/chatopera/clause/wiki/%E6%A6%82%E8%BF%B0" target="_blank">1. 概述</a><br>
 
-<a href="https://github.com/chatopera/clause/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B" target="_blank">2. 快速开始</a><br>
+<a href="https://github.com/chatopera/clause/wiki/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0" target="_blank">2. 系统设计与实现</a><br>
 
 <a href="https://github.com/chatopera/clause/wiki/%E6%9C%8D%E5%8A%A1%E9%83%A8%E7%BD%B2" target="_blank">3. 服务部署</a><br>
 
