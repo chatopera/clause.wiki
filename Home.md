@@ -1,4 +1,4 @@
-Welcome to the clause wiki!
+Welcome to Chatopera Clause wiki!
 
 请使用右侧导航栏了解项目各项介绍！
 
