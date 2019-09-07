@@ -10,4 +10,4 @@
 
 <a href="https://github.com/chatopera/clause/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA" target="_blank">6. 开发环境搭建</a><br>
 
-<a href="https://github.com/chatopera/clause/wiki/FAQ" target="_blank">6. FAQ</a><br>
+<a href="https://github.com/chatopera/clause/wiki/FAQ" target="_blank">7. FAQ</a><br>
