@@ -12,6 +12,6 @@
 
 [开发环境搭建](https://github.com/chatopera/clause/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA)
 
-[API 文档](https://chatopera.github.io/clause)
+[API 文档](https://github.com/chatopera/clause/wiki/API%E6%96%87%E6%A1%A3)
 
 [FAQ](https://github.com/chatopera/clause/wiki/FAQ)
