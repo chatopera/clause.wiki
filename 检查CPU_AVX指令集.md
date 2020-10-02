@@ -16,3 +16,7 @@ grep flags /proc/cpuinfo |grep avx
 ![image](https://user-images.githubusercontent.com/3538629/94794855-0cc21a80-040f-11eb-827f-1024c0f520ff.png)
 
 该指令集在 2012年以后的机器上，普遍支持，比较常见。
+
+# 下一步
+
+[依赖环境](https://github.com/chatopera/clause/wiki/%E4%BE%9D%E8%B5%96%E7%8E%AF%E5%A2%83)
