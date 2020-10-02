@@ -1,4 +1,4 @@
-Clause 服务中， sysdicts 模块使用 docker 镜像运行，并依赖于 [AVX指令集](https://www.expreview.com/13236.html)，所以在开发和部署环境中，均需要保证 CPU 支持 [AVX指令集](https://www.expreview.com/13236.html)。
+Clause 服务中， sysdicts 模块使用 docker 镜像运行，并依赖于 [AVX指令集](https://github.com/chatopera/clause/files/5320674/AVX.pdf)，所以在开发和部署环境中，均需要保证 CPU 支持 [AVX指令集](https://github.com/chatopera/clause/files/5320674/AVX.pdf)。
 
 ## 检查方法
 
