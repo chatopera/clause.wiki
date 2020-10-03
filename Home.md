@@ -14,26 +14,16 @@ Clause 使用了行业多个成熟的技术，包括自然语言处理、搜索�
 Clause 是对开发人员友好的，通过编程的方式实现满足需求的聊天机器人。Chatopera同时也提供“对话即服务”的平台 - Chatopera云服务，
 [https://bot.chatopera.com/](https://bot.chatopera.com/)。
 
-## Chatopera 云服务
+<details>
+<summary>目录</summary>
+<p>
 
-**Chatopera 云服务拥有对开发人员、业务人员和测试人员都友好的用户体验，减少了运营成本、人力成本；对聊天机器人使用情况分析，系统集成有更多支持。** 企业可以使用Chatopera云服务验证机器人服务的价值，在有条件的情况下寻求私有部署服务。
+- [OneBot 实现](#onebot-实现)
+- [SDK／开发框架](#sdk开发框架)
+- [应用案例](#应用案例)
 
-<p align="center">
-  <b>Chatopera云服务， <a href="https://bot.chatopera.com" target="_blank">点击链接使用</a></b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/64471116-7b3a9780-d17f-11e9-80b5-d176792d6a99.png" width="600">
 </p>
-
-## 出版物
-构建聊天机器人，尤其是能达到智能问答的任务，是很难的，理解自然语言是很难的，Chatopera 团队也出版[《智能问答与深度学习》](https://github.com/l11x0m7/book-of-qna-code)一书介绍相关知识。
-
-
-#  下一步
-
-[系统设计与实现](https://github.com/chatopera/clause/wiki/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0)
-
-[快速开始](https://github.com/chatopera/clause-py-demo)
-
-[服务部署](https://github.com/chatopera/clause/wiki/%E6%9C%8D%E5%8A%A1%E9%83%A8%E7%BD%B2)
+</details>
 
 
 
