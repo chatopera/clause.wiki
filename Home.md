@@ -5,7 +5,6 @@ Welcome to Chatopera Clause wiki!
 
 中文语义理解系统，聊天机器人。
 
-<details>
 <summary>目录</summary>
 <p>
 
@@ -14,7 +13,6 @@ Welcome to Chatopera Clause wiki!
 - [应用案例](#应用案例)
 
 </p>
-</details>
 
 
 
@@ -22,6 +20,3 @@ Welcome to Chatopera Clause wiki!
 
 [co-banner-image]: https://user-images.githubusercontent.com/3538629/42383104-da925942-8168-11e8-8195-868d5fcec170.png
 [co-url]: https://www.chatopera.com
-
-details::details-content { display: none; }
-details[open]::details-content { display: contents; }
