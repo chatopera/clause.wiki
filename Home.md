@@ -1,9 +1,11 @@
 Welcome to Chatopera Clause wiki!
-![](https://user-images.githubusercontent.com/3538629/64316956-e4d46d80-cfe8-11e9-8342-ec8a250074bf.png)
 
 ## Clause
 
 中文语义理解系统，聊天机器人。
+
+![](https://user-images.githubusercontent.com/3538629/64316956-e4d46d80-cfe8-11e9-8342-ec8a250074bf.png)
+
 
 <summary>目录</summary>
 <p>
