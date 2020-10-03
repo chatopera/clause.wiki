@@ -3,20 +3,20 @@ Welcome to Chatopera Clause wiki!
 
 ## Clause，中文语义理解服务
 
-Clause是Chatopera团队发布一个的开源语义理解服务，为企业、开发者提供了赋能终端智能对话的能力，实现快速、低成本构建稳定的人机对话服务的方案。
+Clause 是 Chatopera 团队发布一个的开源语义理解服务，为企业、开发者提供了赋能终端智能对话的能力，实现快速、低成本构建稳定的人机对话服务的方案。
 
-Clause使用了行业多个成熟的技术，包括自然语言处理、搜索引擎和深度学习。
+Clause 使用了行业多个成熟的技术，包括自然语言处理、搜索引擎和深度学习。
 
 * Clause从标注数据到调试，并上线提供了完整聊天机器人生命周期的支持。
 * Clause使用Baidu的[PaddlePaddle](https://www.paddlepaddle.org.cn/)深度学习框架将数据的价值最大化。
 * Clause的项目开发使用C++开发，从而保证在廉价的机器上也可以高效率的运行。
 
-Clause是对开发人员友好的，通过编程的方式实现满足需求的聊天机器人。Chatopera同时也提供“对话即服务”的平台 - Chatopera云服务，
+Clause 是对开发人员友好的，通过编程的方式实现满足需求的聊天机器人。Chatopera同时也提供“对话即服务”的平台 - Chatopera云服务，
 [https://bot.chatopera.com/](https://bot.chatopera.com/)。
 
-## Chatopera云服务
+## Chatopera 云服务
 
-**Chatopera云服务拥有对开发人员、业务人员和测试人员都友好的用户体验，减少了运营成本、人力成本；对聊天机器人使用情况分析，系统集成有更多支持。** 企业可以使用Chatopera云服务验证机器人服务的价值，在有条件的情况下寻求私有部署服务。
+**Chatopera 云服务拥有对开发人员、业务人员和测试人员都友好的用户体验，减少了运营成本、人力成本；对聊天机器人使用情况分析，系统集成有更多支持。** 企业可以使用Chatopera云服务验证机器人服务的价值，在有条件的情况下寻求私有部署服务。
 
 <p align="center">
   <b>Chatopera云服务， <a href="https://bot.chatopera.com" target="_blank">点击链接使用</a></b><br>
