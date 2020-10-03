@@ -18,4 +18,8 @@ open docs/index.html
 ![image](https://user-images.githubusercontent.com/3538629/71304864-286fad80-2407-11ea-9708-07152339ab70.png)
 
 
-以上。
+# 下一步
+
+[快速开始](https://github.com/chatopera/clause-py-demo)
+
+[开发环境搭建](https://github.com/chatopera/clause/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA)
