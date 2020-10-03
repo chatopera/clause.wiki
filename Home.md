@@ -7,8 +7,8 @@ Welcome to Chatopera Clause wiki!
 
 <summary>目录</summary>
 <p>
-- [概述](https://github.com/chatopera/clause/wiki/%E6%A6%82%E8%BF%B0)
 
+- [概述](https://github.com/chatopera/clause/wiki/%E6%A6%82%E8%BF%B0)
 - [系统设计与实现](https://github.com/chatopera/clause/wiki/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0)
 - [服务部署](https://github.com/chatopera/clause/wiki/%E6%9C%8D%E5%8A%A1%E9%83%A8%E7%BD%B2)
 - [快速开始](https://github.com/chatopera/clause-py-demo)
