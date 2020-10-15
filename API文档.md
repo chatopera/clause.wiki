@@ -1,6 +1,7 @@
 # API 文档
 
-Clause 使用过程
+Clause 使用过程：
+
 <img src="https://user-images.githubusercontent.com/3538629/96083744-67b83f00-0ef0-11eb-8ccf-95e126f076ad.png" width=600 />
 
 服务端为 C++ 实现，并基于 Apache Thrift 框架实现跨语言 PRC SDK。
@@ -32,7 +33,7 @@ open docs/index.html
 即可查看文档。
 
 
-![image](https://user-images.githubusercontent.com/3538629/96084242-57549400-0ef1-11eb-8e68-4044d93c4d7e.png)
+<img src="https://user-images.githubusercontent.com/3538629/96084242-57549400-0ef1-11eb-8e68-4044d93c4d7e.png" width=600 />
 
 
 
