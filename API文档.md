@@ -9,9 +9,9 @@ Clause 使用过程
 
 Table of contents
 
-* [服务端 API 文档](#服务端 API 文档)
+* [服务端 API 文档](./#服务端 API 文档)
 
-* [SDK 文档](#SDK 文档)
+* [SDK 文档](./#SDK 文档)
 
 ## 服务端 API 文档
 
