@@ -150,7 +150,7 @@ data.session = ChatSession(chatbotID=chatbot_id,
   branch="dev" ) # 分支，有连个选项：dev, 调试版本；pro，生产版本
    sessionId = bot.putSession(data).session.id
 
-## 聊天
+### 聊天
 data = Data()
 data.session = ChatSession(id=sessionId)
 data.message = ChatMessage(textMessage= "我想点外卖")
@@ -159,11 +159,11 @@ resp = bot.chat(data)
 
 关于 Session 的描述，参考 [什么是“会话”](https://github.com/chatopera/clause/wiki/%E7%A4%BA%E4%BE%8B%E7%A8%8B%E5%BA%8F#%E4%BB%80%E4%B9%88%E6%98%AF%E4%BC%9A%E8%AF%9D)。
 
-## 更多介绍
+### 更多介绍
 
 参考 [示例程序](https://github.com/chatopera/clause-quick-start) 并阅读源码 [bot.py](https://github.com/chatopera/clause-quick-start/blob/master/bot.py) 进一步了解 SDK 使用。
 
-## 其它语言
+### 其它语言
 
 参考 [其它语言 SDK 及示例程序](https://github.com/chatopera/clause/wiki/%E7%A4%BA%E4%BE%8B%E7%A8%8B%E5%BA%8F#%E7%A8%8B%E5%BA%8F%E5%9C%B0%E5%9D%80)。
 
