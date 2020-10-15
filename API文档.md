@@ -1,4 +1,15 @@
-API文档是描述Clause中C++实现的服务端核心模块的API接口。
+# API 文档
+
+Clause 使用过程
+![image](https://user-images.githubusercontent.com/3538629/96083744-67b83f00-0ef0-11eb-8ccf-95e126f076ad.png)
+
+服务端为 C++ 实现，并基于 Apache Thrift 框架实现跨语言 PRC SDK。
+
+服务端已经封装为 Docker 镜像编排服务，部署简单。 SDK 支持多种语言，参考 [示例程序](https://github.com/chatopera/clause/wiki/%E7%A4%BA%E4%BE%8B%E7%A8%8B%E5%BA%8F)。
+
+## 服务端 API 文档
+
+描述Clause中C++实现的服务端核心模块的API接口。
 
 该文档包含在Github源码中，下载源码：
 
@@ -17,6 +28,13 @@ open docs/index.html
 
 ![image](https://user-images.githubusercontent.com/3538629/71304864-286fad80-2407-11ea-9708-07152339ab70.png)
 
+
+
+## SDK 文档
+
+以下是 SDK 端文档。
+
+TBD
 
 # 下一步
 
