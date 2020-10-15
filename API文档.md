@@ -159,6 +159,17 @@ resp = bot.chat(data)
 
 关于 Session 的描述，参考 [什么是“会话”](https://github.com/chatopera/clause/wiki/%E7%A4%BA%E4%BE%8B%E7%A8%8B%E5%BA%8F#%E4%BB%80%E4%B9%88%E6%98%AF%E4%BC%9A%E8%AF%9D)。
 
+### 其它接口
+
+以上是实现一个聊天机器人创建、训练和对话的过程，还有其它接口，满足定制化开发需求，其使用方法和以上类似。
+
+<img src="https://user-images.githubusercontent.com/3538629/96086494-08106280-0ef5-11eb-879f-e1ed3ec7de75.png" width="800" />
+
+<img src="https://user-images.githubusercontent.com/3538629/96086545-165e7e80-0ef5-11eb-9cec-920d5fce3c1c.png" width="800" />
+
+<img src="https://user-images.githubusercontent.com/3538629/96086595-26765e00-0ef5-11eb-81d4-6fe3eaca6d1e.png" width="800" />
+
+
 ### 更多介绍
 
 参考 [示例程序](https://github.com/chatopera/clause-quick-start) 并阅读源码 [bot.py](https://github.com/chatopera/clause-quick-start/blob/master/bot.py) 进一步了解 SDK 使用。
@@ -166,6 +177,10 @@ resp = bot.chat(data)
 ### 其它语言
 
 参考 [其它语言 SDK 及示例程序](https://github.com/chatopera/clause/wiki/%E7%A4%BA%E4%BE%8B%E7%A8%8B%E5%BA%8F#%E7%A8%8B%E5%BA%8F%E5%9C%B0%E5%9D%80)。
+
+## 技术支持
+
+如遇到使用问题，请建立 [Issue](https://github.com/chatopera/clause/issues)!
 
 # 下一步
 
