@@ -1,7 +1,7 @@
 # API 文档
 
 Clause 使用过程
-![image](https://user-images.githubusercontent.com/3538629/96083744-67b83f00-0ef0-11eb-8ccf-95e126f076ad.png)
+<img src="https://user-images.githubusercontent.com/3538629/96083744-67b83f00-0ef0-11eb-8ccf-95e126f076ad.png" width=600 />
 
 服务端为 C++ 实现，并基于 Apache Thrift 框架实现跨语言 PRC SDK。
 
@@ -9,9 +9,9 @@ Clause 使用过程
 
 Table of contents
 
-* [服务端 API 文档](https://github.com/chatopera/clause/wiki/API%E6%96%87%E6%A1%A3/#服务端 API 文档)
+* [服务端 API 文档](https://github.com/chatopera/clause/wiki/API%E6%96%87%E6%A1%A3#%E6%9C%8D%E5%8A%A1%E7%AB%AF-api-%E6%96%87%E6%A1%A3)
 
-* [SDK 文档](https://github.com/chatopera/clause/wiki/API%E6%96%87%E6%A1%A3/#SDK 文档)
+* [SDK 文档](https://github.com/chatopera/clause/wiki/API%E6%96%87%E6%A1%A3#sdk-%E6%96%87%E6%A1%A3)
 
 ## 服务端 API 文档
 
