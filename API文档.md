@@ -7,6 +7,12 @@ Clause 使用过程
 
 服务端已经封装为 Docker 镜像编排服务，部署简单。 SDK 支持多种语言，参考 [示例程序](https://github.com/chatopera/clause/wiki/%E7%A4%BA%E4%BE%8B%E7%A8%8B%E5%BA%8F)。
 
+Table of contents
+
+* [服务端 API 文档](#服务端 API 文档)
+
+* [SDK 文档](#SDK 文档)
+
 ## 服务端 API 文档
 
 描述Clause中C++实现的服务端核心模块的API接口。
@@ -26,7 +32,7 @@ open docs/index.html
 即可查看文档。
 
 
-![image](https://user-images.githubusercontent.com/3538629/71304864-286fad80-2407-11ea-9708-07152339ab70.png)
+![image](https://user-images.githubusercontent.com/3538629/96084242-57549400-0ef1-11eb-8e68-4044d93c4d7e.png)
 
 
 
