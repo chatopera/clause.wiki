@@ -9,9 +9,9 @@ Clause 使用过程
 
 Table of contents
 
-* [服务端 API 文档](./#服务端 API 文档)
+* [服务端 API 文档](https://github.com/chatopera/clause/wiki/API%E6%96%87%E6%A1%A3/#服务端 API 文档)
 
-* [SDK 文档](./#SDK 文档)
+* [SDK 文档](https://github.com/chatopera/clause/wiki/API%E6%96%87%E6%A1%A3/#SDK 文档)
 
 ## 服务端 API 文档
 
